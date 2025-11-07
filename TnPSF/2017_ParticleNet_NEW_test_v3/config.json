@@ -1,0 +1,8 @@
+{
+    "fit": "single",
+    "out": "2017_ParticleNet_NEW_test_v3",
+    "scale": 2.0,
+    "smear": 0.5,
+    "template1": "../WpeakTemplates_ParticleNet_2017_NEW_test_v3_var.root",
+    "template2": "newbasew17/wtemplates_cvl_var.root"
+}

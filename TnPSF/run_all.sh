@@ -1,0 +1,3 @@
+source run_ScaleSmearFit_2016.sh
+source run_ScaleSmearFit_2017.sh
+source run_ScaleSmearFit_2018.sh

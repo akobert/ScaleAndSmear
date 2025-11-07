@@ -1,0 +1,8 @@
+{
+    "fit": "single",
+    "out": "2016_alt9",
+    "scale": 1.5,
+    "smear": 0.5,
+    "template1": "../WpeakTemplates_2016_var.root",
+    "template2": "newbasew17/wtemplates_cvl_var.root"
+}
